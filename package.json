@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
+    "prebuild": "npm run content:sync",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
