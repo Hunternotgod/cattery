@@ -61,3 +61,17 @@ draft: false
 > 答案：BCD
 ![alt text](<../img/image copy 25.png>)
 ![alt text](<../img/image copy 26.png>)
+
+### 课后习题
+
+1. 讨论网络协议分层的优缺点。
+>  优点：1.降低复杂度；2.各层独立演进；3.灵活复用；<br> 缺点：1.功能冗余；2.额外开销
+
+2. 列出TCP/IP参考模型中的各层的接口数据单元（IDU）
+> ![alt text](<../img/image copy 27.png>)
+
+3. TCP/IP在哪个协议层上将不同的网络进行互联。
+> 网络层。依靠IP协议实现异构网络的互联。
+
+4. 为什么说IP是TCP/IP协议簇的核心。
+> ![alt text](<../img/image copy 28.png>)
