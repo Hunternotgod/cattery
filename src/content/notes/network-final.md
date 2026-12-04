@@ -75,3 +75,55 @@ draft: false
 
 4. 为什么说IP是TCP/IP协议簇的核心。
 > ![alt text](<../img/image copy 28.png>)
+
+
+## 第三章 Internet地址及地址解析
+## 选择题 
+
+![alt text](<../img/image copy 29.png>)
+> 答案：D （1字节是8位）
+![alt text](<../img/image copy 30.png>)
+![alt text](<../img/image copy 31.png>)
+
+![alt text](<../img/image copy 32.png>)
+> 答案：B![alt text](<../img/image copy 33.png>)
+
+
+![alt text](<../img/image copy 34.png>)
+> 答案：C![alt text](<../img/image copy 37.png>)
+
+![alt text](<../img/image copy 38.png>)
+> 答案：B![alt text](<../img/image copy 39.png>)
+
+![alt text](<../img/image copy 40.png>)
+> 答案：B![alt text](<../img/image copy 41.png>)
+
+![alt text](<../img/image copy 42.png>)
+> 答案：A![alt text](<../img/image copy 43.png>)
+
+![alt text](<../img/image copy 44.png>)
+> 答案：C![alt text](<../img/image copy 45.png>)
+
+![alt text](<../img/image copy 46.png>)
+> 答案：B![alt text](<../img/image copy 47.png>)
+
+![alt text](<../img/image copy 48.png>)
+> 答案：D
+
+![alt text](<../img/image copy 49.png>)
+> 答案：B![alt text](<../img/image copy 52.png>)![alt text](<../img/image copy 53.png>)![alt text](<../img/image copy 50.png>)![alt text](<../img/image copy 51.png>)
+
+![alt text](<../img/image copy 54.png>)
+> 答案：B![alt text](<../img/image copy 55.png>)
+
+![alt text](<../img/image copy 56.png>)
+> 答案：C
+
+![alt text](<../img/image copy 57.png>)
+> 答案：D![alt text](<../img/image copy 58.png>)![alt text](<../img/image copy 59.png>)![alt text](<../img/image copy 60.png>)![alt text](<../img/image copy 61.png>)
+
+![alt text](<../img/image copy 62.png>)
+> 答案：A![alt text](<../img/image copy 63.png>)![alt text](<../img/image copy 64.png>)
+
+![alt text](<../img/image copy 65.png>)
+> 答案：ABD![alt text](<../img/image copy 66.png>)![alt text](<../img/image copy 67.png>)![alt text](<../img/image copy 68.png>)
