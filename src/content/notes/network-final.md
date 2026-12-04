@@ -127,3 +127,37 @@ draft: false
 
 ![alt text](<../img/image copy 65.png>)
 > 答案：ABD![alt text](<../img/image copy 66.png>)![alt text](<../img/image copy 67.png>)![alt text](<../img/image copy 68.png>)
+
+
+## 第六章 用户数据报协议 UDP
+### 选择题
+
+![alt text](<../img/image copy 69.png>)
+> 答案：D ![alt text](<../img/image copy 70.png>)![alt text](<../img/image copy 71.png>)![alt text](<../img/image copy 72.png>)
+
+![alt text](<../img/image copy 73.png>)
+> 答案：B![alt text](image-2.png)
+
+![alt text](<../img/image copy 74.png>)
+> 答案：C![alt text](<../img/image copy 75.png>)
+
+![alt text](<../img/image copy 76.png>)
+> 答案：D![alt text](<../img/image copy 77.png>)![alt text](<../img/image copy 78.png>)
+
+![alt text](<../img/image copy 79.png>)
+> 答案：C![alt text](<../img/image copy 80.png>)
+
+![alt text](<../img/image copy 81.png>)
+> 答案：A![alt text](<../img/image copy 82.png>)
+
+![alt text](<../img/image copy 83.png>)
+> 答案：BD ![alt text](<../img/image copy 84.png>)![alt text](<../img/image copy 85.png>)![alt text](<../img/image copy 86.png>)![alt text](<../img/image copy 87.png>)
+
+![alt text](<../img/image copy 88.png>)
+> 答案：BCD ![alt text](<../img/image copy 89.png>)
+
+![alt text](<../img/image copy 90.png>)
+> 答案：BC![alt text](<../img/image copy 91.png>)
+
+![alt text](<../img/image copy 92.png>)
+> 答案：AD![alt text](<../img/image copy 93.png>)![alt text](<../img/image copy 94.png>)
