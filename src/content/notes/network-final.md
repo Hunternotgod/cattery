@@ -223,3 +223,66 @@ draft: false
 
 ![alt text](<../img/image copy 140.png>)
 > 答案：AB![alt text](image-6.png)
+
+
+## 第十五章 应用层系统服务
+![alt text](<../img/image copy 141.png>)
+> 答案：A![alt text](<../img/image copy 142.png>)
+
+![alt text](<../img/image copy 143.png>)
+> 答案：C![alt text](<../img/image copy 144.png>)
+
+![alt text](<../img/image copy 145.png>)
+> 答案：C![alt text](<../img/image copy 146.png>)
+
+![alt text](<../img/image copy 147.png>)
+> 答案：D![alt text](<../img/image copy 148.png>)
+
+![alt text](<../img/image copy 149.png>)
+> 答案：D
+
+![alt text](<../img/image copy 150.png>)
+> 答案：C![alt text](<../img/image copy 151.png>)
+
+![alt text](<../img/image copy 152.png>)
+> 答案：A![alt text](<../img/image copy 153.png>)![alt text](<../img/image copy 154.png>)
+
+![alt text](<../img/image copy 155.png>)
+> 答案：A
+
+![alt text](<../img/image copy 156.png>)
+> 答案：B![alt text](<../img/image copy 157.png>)
+
+![alt text](<../img/image copy 158.png>)
+> 答案：C
+
+![alt text](<../img/image copy 159.png>)
+> 答案：B
+
+![alt text](<../img/image copy 160.png>)
+> 答案：D![alt text](<../img/image copy 161.png>)
+
+![alt text](<../img/image copy 162.png>)
+> 答案：A
+
+![alt text](<../img/image copy 163.png>)
+> 答案：C
+
+![alt text](<../img/image copy 164.png>)
+> 答案：D ![alt text](<../img/image copy 166.png>)![alt text](<../img/image copy 167.png>)
+
+![alt text](<../img/image copy 168.png>)
+> 答案：BCD![alt text](<../img/image copy 170.png>)
+
+![alt text](<../img/image copy 171.png>)
+> 答案：ABC ![alt text](<../img/image copy 172.png>)
+
+![alt text](<../img/image copy 173.png>)
+> 答案：BCD ![alt text](<../img/image copy 179.png>) ![alt text](<../img/image copy 180.png>)
+
+![alt text](<../img/image copy 176.png>)
+> 答案：AD![alt text](<../img/image copy 177.png>)
+
+![alt text](<../img/image copy 178.png>)
+> 答案：AD
+
