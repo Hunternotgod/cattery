@@ -161,3 +161,65 @@ draft: false
 
 ![alt text](<../img/image copy 92.png>)
 > 答案：AD![alt text](<../img/image copy 93.png>)![alt text](<../img/image copy 94.png>)
+
+## 第七章 传输控制协议 TCP
+### 选择题
+![alt text](<../img/image copy 95.png>)
+> 答案： D ![alt text](<../img/image copy 96.png>)
+
+![alt text](<../img/image copy 97.png>)
+> 答案：D ![alt text](<../img/image copy 98.png>)
+
+![alt text](<../img/image copy 99.png>)
+> 答案：D![alt text](<../img/image copy 100.png>)![alt text](<../img/image copy 101.png>)![alt text](<../img/image copy 102.png>)
+
+![alt text](image-3.png)
+> 答案：A ![alt text](image-5.png)![alt text](<../img/image copy 103.png>)![alt text](<../img/image copy 104.png>)![alt text](image-4.png)![alt text](<../img/image copy 106.png>)
+
+![alt text](<../img/image copy 107.png>)
+> 答案：B ![alt text](<../img/image copy 108.png>)![alt text](<../img/image copy 109.png>)
+
+![alt text](<../img/image copy 110.png>)
+> 答案：D
+
+![alt text](<../img/image copy 111.png>)
+> 答案：A ![alt text](<../img/image copy 112.png>)
+
+![alt text](<../img/image copy 113.png>)
+> 答案：D ![alt text](<../img/image copy 114.png>)
+
+![alt text](<../img/image copy 115.png>)
+> 答案：B![alt text](<../img/image copy 116.png>)
+
+![alt text](<../img/image copy 117.png>)
+> 答案：D
+
+![alt text](<../img/image copy 118.png>)
+> 答案：C
+
+![alt text](<../img/image copy 119.png>)
+> 答案：ABCD ![alt text](<../img/image copy 120.png>)
+
+![alt text](<../img/image copy 121.png>)
+> 答案：ABC ![alt text](<../img/image copy 122.png>)![alt text](<../img/image copy 123.png>)
+
+![alt text](<../img/image copy 124.png>)
+> 答案：BC ![alt text](<../img/image copy 125.png>)![alt text](<../img/image copy 126.png>)
+
+![alt text](<../img/image copy 127.png>)
+> 答案：ABC
+
+![alt text](<../img/image copy 128.png>)
+> 答案：BC ![alt text](<../img/image copy 129.png>)![alt text](<../img/image copy 130.png>)
+
+![alt text](<../img/image copy 131.png>)
+> 答案：AB ![alt text](<../img/image copy 132.png>)![alt text](<../img/image copy 133.png>)
+
+![alt text](<../img/image copy 134.png>)
+> 答案：BC![alt text](<../img/image copy 135.png>)![alt text](<../img/image copy 136.png>)
+
+![alt text](<../img/image copy 137.png>)
+> 答案：AD ![alt text](<../img/image copy 138.png>)![alt text](<../img/image copy 139.png>)
+
+![alt text](<../img/image copy 140.png>)
+> 答案：AB![alt text](image-6.png)
