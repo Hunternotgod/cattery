@@ -26,3 +26,6 @@ draft: false
 ![alt text](<../img/image copy 191.png>)
 ![alt text](<../img/image copy 192.png>)
 ![alt text](<../img/image copy 193.png>)
+
+### 另一张卷子
+src\content\notes\变式重测-错题单.pdf
