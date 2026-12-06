@@ -23,9 +23,37 @@ draft: false
 ![alt text](<../img/image copy 190.png>)
 
 ### 突击记忆表
-![alt text](<../img/image copy 191.png>)
-![alt text](<../img/image copy 192.png>)
-![alt text](<../img/image copy 193.png>)
+![alt text](<../img/image copy 208.png>)
+![alt text](<../img/image copy 209.png>)
 
 ### 另一张卷子
 src\content\notes\变式重测-错题单.pdf
+
+## 第二章
+
+## 选择题
+![alt text](<../img/image copy 194.png>)
+![alt text](<../img/image copy 195.png>)
+![alt text](<../img/image copy 196.png>)
+
+## 填空题
+![alt text](<../img/image copy 197.png>)
+![alt text](<../img/image copy 198.png>)
+
+## 判断题
+![alt text](<../img/image copy 199.png>)
+
+## 名词
+![alt text](<../img/image copy 200.png>)
+![alt text](<../img/image copy 201.png>)
+
+## 简答题
+![alt text](<../img/image copy 202.png>)
+![alt text](<../img/image copy 203.png>)
+
+## 综合应用题
+![alt text](<../img/image copy 204.png>)
+
+## 突击记忆表
+![alt text](<../img/image copy 205.png>)
+![alt text](<../img/image copy 206.png>)
